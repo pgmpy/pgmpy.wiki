@@ -1,1 +1,1 @@
-Welcome to the PgmPy wiki!
+Welcome to the pgmpy wiki!
