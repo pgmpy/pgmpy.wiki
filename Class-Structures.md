@@ -1,4 +1,5 @@
 ### Models Class Structure
+Link: https://s33.postimg.org/qfuaemwin/model.png
 ![Models class structure](https://s33.postimg.org/qfuaemwin/model.png)
 Dot code:
 ```dot
@@ -18,6 +19,7 @@ digraph Model {
 }
 ```
 ### Parameterization Class Structure
+Link: https://s33.postimg.org/dpq216tlr/parameterization.png
 ![Parametrization Class Structure](https://s33.postimg.org/dpq216tlr/parameterization.png)
 Dot code:
 ```dot
