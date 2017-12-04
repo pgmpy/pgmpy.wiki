@@ -39,3 +39,22 @@ digraph Parameterization {
   "BaseDistribution" -> "GaussianDistribution"
 }
 ```
+### Inference Class Structure
+Link: https://s33.postimg.org/eta6deebj/inference.png
+![Inference Class Structure](https://s33.postimg.org/eta6deebj/inference.png)
+Dot code:
+```dot
+digraph Inference {
+  "object" -> "Inference"
+  "object" -> "BaseEliminationOrder"
+  "BaseEliminationOrder" -> "WeightedMinFill"
+  "BaseEliminationOrder" -> "MinNeighbours"
+  "BaseEliminationOrder" -> "MinWeight"
+  "BaseEliminationOrder" -> "MinFill"
+  "Inference" -> "DBNInference"
+  "Inference" -> "VariableElimination"
+  "Inference" -> "BeliefPropagation"
+  "Inference" -> "Mplp"
+}
+
+```
