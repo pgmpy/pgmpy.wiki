@@ -1,0 +1,1 @@
+![Models class structure](https://ibb.co/bxmG4b)
