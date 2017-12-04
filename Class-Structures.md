@@ -58,3 +58,23 @@ digraph Inference {
 }
 
 ```
+### Learning class structure
+Link: https://s33.postimg.org/ceiaspxzz/learning.png
+![Learning class Structure](https://s33.postimg.org/ceiaspxzz/learning.png)
+Dot code:
+```dot
+digraph Learning {
+  "object" -> "BaseEstimator"
+  "BaseEstimator" -> "ParameterEstimator"
+  "BaseEstimator" -> "StructureEstimator"
+  "ParameterEstimator" -> "MaximumLikelihoodEstimator"
+  "ParameterEstimator" -> "BayesianEstimator"
+  "BaseEstimator" -> "StructureScore"
+  "StructureScore" -> "BDeuScore"
+  "StructureScore" -> "BICScore"
+  "StructureScore" -> "K2Score"
+  "StructureEstimator" -> "ConstrainedBasedEstimator"
+  "StructureEstimator" -> "ExhaustiveSearch"
+  "StructureEstimator" -> "HillClimbSearch"
+}
+```
