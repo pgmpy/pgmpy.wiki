@@ -22,7 +22,7 @@ git commit -m
 git push origin master
 ```
 
-# Deploying to pip:
+# Deploying to pypi:
 Step 1: Verify that the file `.pypirc` exists. If not create one with the following content:
 ```
 [distutils]
