@@ -23,5 +23,36 @@ git push origin master
 ```
 
 # Deploying to pip:
+Step 1: Verify that the file `.pypirc` exists. If not create one with the following content:
+```
+[distutils]
+index-servers=
+    testpypi
+    pypi
+ 
+[testpypi]
+repository = https://testpypi.python.org/pypi
+username = name_of_the_user
+password = hunter2
+ 
+[pypi]
+repository = https://pypi.python.org/pypi
+username = name_of_the_user
+password = hunter2
+```
+Step 2: Make sure the `dist/` dir is clean. Build the distribution package using: `python setup.py sdist bdist_wheel`. This should generate a couple of files in `dist/`.
+Step 3: Install `twine` with `conda install twine`.
+Step 4: Upload package to testpypi using:
+```
+twine upload --repository-url https://test.pypi.org/legacy/ dist/*
+```
+Step 5: Test that everything works on testpypi. To install the package use:
+```
+python3 -m pip install --index-url https://test.pypi.org/simple/ pgmpy
+```
+Step 6: Upload to pypi using:
+```
+twine upload dist/*
+```
 
 # Deploying to anaconda:
