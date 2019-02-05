@@ -21,6 +21,9 @@ git add *
 git commit -m
 git push origin master
 ```
+# Checklist before creating package to deploy:
+1. Check if pgmpy.__version__ has been updated.
+2. Check if CHANGELOG has all the changes.
 
 # Deploying to pypi:
 Step 1: Verify that the file `.pypirc` exists. If not create one with the following content:
