@@ -58,4 +58,19 @@ Step 6: Upload to pypi using:
 twine upload dist/*
 ```
 
-# Deploying to anaconda:
+# Deploying to anaconda: (Not complete)
+Step 1: Check if `anaconda-client` and `conda-build` are installed else:
+```
+conda install anaconda-client conda-build
+```
+Step 2: Check if `meta.yaml`, `build.sh` and `build.bat` files exist in the base dir.
+Step 3: To build the package run:
+```
+conda config --set anaconda_upload no
+conda build .
+```
+Step 4: Upload package to anaconda cloud
+```
+anaconda login
+anaconda upload /your/path/conda-package.tar.bz2
+```
