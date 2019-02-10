@@ -1,4 +1,8 @@
 # Building Docs:
+Dependencies:
+1. sphinx
+2. nbsphinx
+3. numpydoc
 
 Directory structure:
 ```
