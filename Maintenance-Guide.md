@@ -47,8 +47,8 @@ repository = https://pypi.python.org/pypi
 username = name_of_the_user
 password = hunter2
 ```
-Step 2: Make sure the `dist/` dir is clean. Build the distribution package using: `python setup.py sdist bdist_wheel`. This should generate a couple of files in `dist/`.
-Step 3: Install `twine` with `conda install twine`.
+Step 2: Make sure the `dist/` dir is clean. Build the distribution package using: `python setup.py sdist bdist_wheel`. This should generate a couple of files in `dist/`.  
+Step 3: Install `twine` with `conda install twine`.  
 Step 4: Upload package to testpypi using:
 ```
 twine upload --repository-url https://test.pypi.org/legacy/ dist/*
