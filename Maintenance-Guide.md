@@ -65,15 +65,18 @@ twine upload dist/*
 # Deploying to anaconda: (Not complete)
 Step 1: Check if `anaconda-client` and `conda-build` are installed else:
 ```
-conda install anaconda-client conda-build
+conda install anaconda-client conda-build conda-verify
 ```
-Step 2: Check if `meta.yaml`, `build.sh` and `build.bat` files exist in the base dir.
-Step 3: To build the package run:
+Step 2: Check if `meta.yaml` files exist in the base dir.
+Step 3: Make sure `conda_builds` dir exists.
+Step 4: To build the packages run:
 ```
-conda config --set anaconda_upload no
-conda build .
+conda build meta.yml --python 3.5 --python 3.6 --python 3.7 --output-dir conda_builds --numpy <latest_numpy_version>
 ```
-Step 4: Upload package to anaconda cloud
+Step 4: Convert the built package for other platforms
+```
+```
+Step 5: Upload package to anaconda cloud
 ```
 anaconda login
 anaconda upload /your/path/conda-package.tar.bz2
