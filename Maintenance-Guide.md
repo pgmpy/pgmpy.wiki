@@ -62,12 +62,12 @@ Step 6: Upload to pypi using:
 twine upload dist/*
 ```
 
-# Deploying to anaconda: (Not complete)
-Step 1: Check if `anaconda-client` and `conda-build` are installed else:
+# Deploying to anaconda:
+Step 1: Check if `anaconda-client`, `conda-build`, `conda-verify` are installed else:
 ```
 conda install anaconda-client conda-build conda-verify
 ```
-Step 2: Check if `meta.yaml` files exist in the base dir.
+Step 2: Make sure `meta.yaml` files exist in the base dir.
 Step 3: Make sure `conda_builds` dir exists.
 Step 4: To build the packages run:
 ```
@@ -82,5 +82,6 @@ conda convert --platform all conda_builds/linux-64/pgmpy-<version>-py37_0.tar.bz
 Step 5: Upload package to anaconda cloud
 ```
 anaconda login
+# Do this for each build package
 anaconda upload /conda-builds/linux64/pgmpy<version_etc>.tar.bz2
 ```
