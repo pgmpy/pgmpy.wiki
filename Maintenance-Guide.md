@@ -79,5 +79,5 @@ Step 4: Convert the built package for other platforms
 Step 5: Upload package to anaconda cloud
 ```
 anaconda login
-anaconda upload /your/path/conda-package.tar.bz2
+anaconda upload /conda-builds/linux64/pgmpy<version_etc>.tar.bz2
 ```
