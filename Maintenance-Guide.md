@@ -76,8 +76,8 @@ conda build meta.yml --python 3.6 --python 3.7 --output-folder conda_builds --nu
 ```
 Step 4: Convert the built package for other platforms
 ```
-conda convert --platform {osx-64,linux-32,linux-64,win-32,win-64} conda_builds/linux-64/pgmpy-<version>-py36_0.tar.bz2 -o conda_builds/
-conda convert --platform {osx-64,linux-32,linux-64,win-32,win-64} conda_builds/linux-64/pgmpy-<version>-py37_0.tar.bz2 -o conda_builds/
+conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py36_0.tar.bz2 -o conda_builds/
+conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py37_0.tar.bz2 -o conda_builds/
 ```
 Step 5: Upload package to anaconda cloud
 ```
