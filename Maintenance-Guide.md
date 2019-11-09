@@ -63,7 +63,7 @@ twine upload dist/*
 ```
 
 # Deploying to anaconda:
-We build anaconda package from the pypi package. So, always deploy to pypi before building for conda.
+We build anaconda package from the pypi package. So, always deploy to pypi before building for conda.  
 Step 1: Check if `anaconda-client`, `conda-build`, `conda-verify` are installed else:
 ```
 conda install anaconda-client conda-build conda-verify
