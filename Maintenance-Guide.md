@@ -68,15 +68,14 @@ Step 1: Check if `anaconda-client`, `conda-build`, `conda-verify` are installed 
 ```
 conda install anaconda-client conda-build conda-verify
 ```
-Step 2: Make sure `meta.yaml` files exist in the base dir. Update the version and sha256 fields.
-Step 3: Make sure `conda_builds` dir exists.
+Step 2: Make sure `meta.yaml` files exist in the base dir. Update the version in `meta.yaml`.  
+Step 3: Make sure `conda_builds` dir exists.  
 Step 4: To build the packages run:
 ```
-conda build meta.yml --python 3.5 --python 3.6 --python 3.7 --output-folder conda_builds --numpy <latest_numpy_version>
+conda build meta.yml --python 3.6 --python 3.7 --output-folder conda_builds --numpy <latest_numpy_version>
 ```
 Step 4: Convert the built package for other platforms
 ```
-conda convert --platform {osx-64,linux-32,linux-64,win-32,win-64} conda_builds/linux-64/pgmpy-<version>-py35_0.tar.bz2 -o conda_builds/
 conda convert --platform {osx-64,linux-32,linux-64,win-32,win-64} conda_builds/linux-64/pgmpy-<version>-py36_0.tar.bz2 -o conda_builds/
 conda convert --platform {osx-64,linux-32,linux-64,win-32,win-64} conda_builds/linux-64/pgmpy-<version>-py37_0.tar.bz2 -o conda_builds/
 ```
