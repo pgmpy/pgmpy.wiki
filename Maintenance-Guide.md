@@ -83,5 +83,5 @@ Step 5: Upload package to anaconda cloud
 ```
 anaconda login
 # Do this for each build package
-anaconda upload /conda-builds/linux64/pgmpy<version_etc>.tar.bz2
+anaconda upload conda-builds/linux-64/pgmpy<version_etc>.tar.bz2
 ```
