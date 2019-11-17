@@ -80,8 +80,11 @@ conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py36_<build
 conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py37_<build_no>.tar.bz2 -o conda_builds/
 ```
 Step 5: Upload package to anaconda cloud
-```
+```bash
 anaconda login
-# Do this for each build package
-anaconda upload conda-builds/linux-64/pgmpy<version_etc>.tar.bz2
+# Upload all the packages to conda
+for path in $(find conda_builds -name "*.tar.bz2")
+do
+anaconda upload $path
+done
 ```
