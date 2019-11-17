@@ -50,32 +50,32 @@ password = hunter2
 Step 2: Make sure the `dist/` dir is clean. Build the distribution package using: `python setup.py sdist bdist_wheel`. This should generate a couple of files in `dist/`.  
 Step 3: Install `twine` with `conda install twine`.  
 Step 4: Upload package to testpypi using:
-```
+```bash
 twine upload --repository-url https://test.pypi.org/legacy/ dist/*
 ```
 Step 5: Test that everything works on testpypi. To install the package use:
-```
+```bash
 python3 -m pip install --index-url https://test.pypi.org/simple/ pgmpy
 ```
 Step 6: Upload to pypi using:
-```
+```bash
 twine upload dist/*
 ```
 
 # Deploying to anaconda:
 We build anaconda package from the pypi package. So, always deploy to pypi before building for conda.  
 Step 1: Check if `anaconda-client`, `conda-build`, `conda-verify` are installed else:
-```
+```bash
 conda install anaconda-client conda-build conda-verify
 ```
 Step 2: Make sure `meta.yaml` files exist in the base dir. Update the version in `meta.yaml`.  
 Step 3: Make sure `conda_builds` dir exists.  
 Step 4: To build the packages run:
-```
+```bash
 conda build meta.yaml --python 3.6 --python 3.7 --output-folder conda_builds --numpy <latest_numpy_version>
 ```
 Step 4: Convert the built package for other platforms
-```
+```bash
 conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py36_<build_no>.tar.bz2 -o conda_builds/
 conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py37_<build_no>.tar.bz2 -o conda_builds/
 ```
