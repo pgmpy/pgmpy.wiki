@@ -74,7 +74,7 @@ Step 1: Check if `anaconda-client`, `conda-build`, `conda-verify` are installed 
 ```bash
 conda install anaconda-client conda-build conda-verify
 ```
-Step 2: Make sure `meta.yaml` files exist in the base dir. Update the version in `meta.yaml`.  
+Step 2: Make sure `meta.yaml` files exist in the base dir. **Update the version in `meta.yaml`.**  
 Step 3: Make sure `conda_builds` dir exists.  
 Step 4: To build the packages run:
 ```bash
