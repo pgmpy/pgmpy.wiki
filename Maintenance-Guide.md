@@ -89,7 +89,7 @@ Step 5: Upload package to anaconda cloud
 ```bash
 anaconda login
 # Upload all the packages to conda
-for path in $(find conda_builds -name "*.tar.bz2")
+for path in $(find conda_builds -name "pgmpy-<version_number. eg:0.1.9>-*.tar.bz2")
 do
 anaconda upload $path
 done
