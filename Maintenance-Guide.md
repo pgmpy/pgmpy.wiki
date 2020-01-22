@@ -30,6 +30,12 @@ git push origin master
 2. Check if `CHANGELOG` has all the changes.
 
 # Deploying to pypi:
+From 0.1.10:
+```
+git push origin dev:release
+```
+
+The previous process was:
 Step 1: Verify that the file `.pypirc` exists. If not create one with the following content:
 ```
 [distutils]
