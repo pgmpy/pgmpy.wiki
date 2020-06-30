@@ -36,6 +36,7 @@ git push origin dev:release
 ```
 
 The previous process was:
+
 Step 1: Verify that the file `.pypirc` exists. If not create one with the following content:
 ```
 [distutils]
@@ -78,12 +79,13 @@ Step 2: Make sure `meta.yaml` files exist in the base dir. **Update the version 
 Step 3: Make sure `conda_builds` dir exists.  
 Step 4: To build the packages run:
 ```bash
-conda build meta.yaml --python 3.6 --python 3.7 --output-folder conda_builds --numpy <latest_numpy_version>
+conda build meta.yaml --python 3.6 --python 3.7 --python 3.8 --output-folder conda_builds --numpy <latest_numpy_version>
 ```
 Step 4: Convert the built package for other platforms
 ```bash
 conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py36_<build_no>.tar.bz2 -o conda_builds/
 conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py37_<build_no>.tar.bz2 -o conda_builds/
+conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py38_<build_no>.tar.bz2 -o conda_builds/
 ```
 Step 5: Upload package to anaconda cloud
 ```bash
