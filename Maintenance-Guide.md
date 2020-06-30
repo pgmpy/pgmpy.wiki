@@ -98,8 +98,10 @@ done
 ```
 # Create new release on github
 Step 1: Tag the latest commit as: v0.<int>.<int>
+
 Step 2: Push the commit to upstream:
 ```bash
 git push upstream v0.<int>.<int>
 ```
+
 Step 3: Create a new release on github and upload files from `pgmpy/dist` dir.
