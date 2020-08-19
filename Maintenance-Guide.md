@@ -3,6 +3,7 @@ Dependencies:
 1. sphinx
 2. nbsphinx
 3. numpydoc
+4. sphinx_rtd_theme
 
 Directory structure:
 ```
