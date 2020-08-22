@@ -106,3 +106,10 @@ git push upstream v0.<int>.<int>
 ```
 
 Step 3: Create a new release on github and upload files from `pgmpy/dist` dir.
+
+# Generating and deploying benchmarks
+
+1. Clone the repository: https://github.com/pgmpy/pgmpy-benchmarks
+2. Install asv using: `pip install asv`
+3. Generate benchmarks using: `asv run`
+4. Deploy using: `asv gh-pages`
