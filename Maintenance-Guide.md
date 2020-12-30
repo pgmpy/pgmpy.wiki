@@ -12,6 +12,8 @@ Directory structure:
        |- html (git repo pointing to: git@github.com:pgmpy/pgmpy.github.io.git)
        |- doctrees
 ```
+Update the docs version no in pgmpy/docs/conf.py
+
 For building docs:
 
 ```bash
