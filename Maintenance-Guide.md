@@ -69,7 +69,7 @@ python3 -m pip install --index-url https://test.pypi.org/simple/ pgmpy
 ```
 Step 6: Upload to pypi using:
 ```bash
-twine upload dist/*
+twine upload --repository-url https://upload.pypi.org/legacy/ dist/*
 ```
 
 # Deploying to anaconda:
