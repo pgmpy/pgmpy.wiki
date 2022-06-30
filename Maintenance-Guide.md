@@ -34,7 +34,8 @@ git push origin master
 ```
 # Checklist before creating package to deploy:
 1. Check if `pgmpy.__version__` has been updated.
-2. Check if `CHANGELOG` has all the changes.
+2. Check if version is updated in `meta.yaml`.
+3. Check if `CHANGELOG` has all the changes.
 
 # Deploying to pypi:
 From 0.1.10:
