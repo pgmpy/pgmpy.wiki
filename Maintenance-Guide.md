@@ -91,10 +91,10 @@ conda build meta.yaml --python 3.7 --python 3.8 --python 3.9 --python 3.10 --out
 ```
 Step 4: Convert the built package for other platforms
 ```bash
-conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py36_<build_no>.tar.bz2 -o conda_builds/
 conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py37_<build_no>.tar.bz2 -o conda_builds/
 conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py38_<build_no>.tar.bz2 -o conda_builds/
 conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py39_<build_no>.tar.bz2 -o conda_builds/
+conda convert --platform 'all' conda_builds/linux-64/pgmpy-<version>-py310_<build_no>.tar.bz2 -o conda_builds/
 ```
 Step 5: Upload package to anaconda cloud
 ```bash
