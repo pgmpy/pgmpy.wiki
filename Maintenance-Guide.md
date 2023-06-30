@@ -87,7 +87,11 @@ Step 2: Make sure `meta.yaml` files exist in the base dir. **Update the version 
 Step 3: Make sure `conda_builds` dir exists.  
 Step 4: To build the packages run:
 ```bash
-conda build meta.yaml --python 3.7 --python 3.8 --python 3.9 --python 3.10 --output-folder conda_builds --numpy <latest_numpy_version>
+conda build meta.yaml --python 3.8 --output-folder conda_builds --numpy <latest_numpy_version>
+conda build meta.yaml --python 3.9 --output-folder conda_builds --numpy <latest_numpy_version>
+conda build meta.yaml --python 3.10 --output-folder conda_builds --numpy <latest_numpy_version>
+conda build meta.yaml --python 3.11 --output-folder conda_builds --numpy <latest_numpy_version>
+
 ```
 Step 4: Convert the built package for other platforms
 ```bash
