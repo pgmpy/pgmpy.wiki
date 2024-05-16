@@ -33,8 +33,9 @@ References
 2. https://arxiv.org/pdf/1302.4983
 
 ## Make Linear Gaussian Bayesian Networks and Structural Equation Models interoperable
-Theoretically, there is a significant overlap between Linear Gaussian Bayesian Networks (BNs) and Structural Equation Models (SEM). The main two differences are: 
-1. SEMs have explicit error terms.
-2. Error correlation is allowed in SEMs.
+Theoretically, there is a significant overlap between Linear Gaussian Bayesian Networks (BNs) and Structural Equation Models (SEM), with two main differences:
+1. SEMs include explicit error terms.
+2. SEMs permit error correlation.
 
-With this, Linear Gaussian BNs can be assumed to be a special case of SEMs. pgmpy currently has completely separate implementations of both Linear Gaussian BNs and SEM. In this project, we would like to combine these two implementations to share some of the estimation algorithms.
+Given these similarities, Linear Gaussian BNs can be viewed as a special case of SEMs. Currently, pgmpy has separate implementations for Linear Gaussian BN and SEM. This project aims to integrate these two 
+models and make them interoperable while sharing some of the current algorithm implementations. More details on exact changes still to be decided. 
