@@ -16,7 +16,7 @@ Directory structure:
 Update the pgmpy version in pgmpy/docs/conf.py.
 
 Before building docs two symlinks need to be added:
-1. `pgmpy/examples` should be symlinked to `docs/examples` dir. [`ln -s $PWD/examples $PWD/docs/examples` in Linux]
+1. `pgmpy/examples` should be symlinked to `docs/examples` dir. [run `ln -s $PWD/examples $PWD/docs/examples` in Linux]
 2. `pgmpy_notebook/notebooks` should be symlinked to `docs/detailed_notebooks` dir.
 
 For building docs:
