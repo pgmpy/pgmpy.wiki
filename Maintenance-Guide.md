@@ -8,6 +8,7 @@ Dependencies:
 Directory structure:
 ```
 |- pgmpy
+|- pgmpy_notebook
 |- pgmpy_docs
        |- html (git repo pointing to: git@github.com:pgmpy/pgmpy.github.io.git)
        |- doctrees
