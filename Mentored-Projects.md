@@ -1,11 +1,12 @@
-Here is a list of potential mentored projects. If you are interested in working on any of these, please email me at ankurankan [at] gmail [dot] com. Additionally, there also funding opportunities we could apply for together for these projects:
-1. NumFocus Small Developments Grant
-2. Google Summer of Code
+If you are looking for a project to work on, have a look at some potential mentored projects below. Please feel free to suggest any other ideas. If you find any of the projects interesting or want to discuss them, please feel free to email me at ankurankan [at] gmail [dot] com. Additionally, there are also a few funding opportunities that we could apply for to fund your time:
 
-## Implement base classes for representing Maximal Ancestral Graphs (MAGs) and Partial Ancestral Graphs (PAGs)
+1. NumFocus Small Developments Grant: https://numfocus.org/programs/small-development-grants
+2. Outreachy: https://www.outreachy.org/docs/community/#intern-funding
+3. Google Summer of Code: https://summerofcode.withgoogle.com/
 
-Some structure learning algorithms, such as Fast Causal Infernce (FCI) outputs a PAG/MAG. Unlike Directed Acyclic Graphs(DAGs) and PDAG (Partial Directed Acyclic Graphs), PAGs and MAGs can
-potentially have four different types of edges: directed (->, <-), bidirected (<->), partially directed (o->, <-o), non-directed (o-o). Currently, pgmpy internally uses networkx for representing DAGs and CPDAGs; however, networkx doesn't offer a straightforward way to represent these different types of edges. One potential way to represent all these different edge types in networkx is to specify edge attributes. For example:
+## Implement classes for representing Maximal Ancestral Graphs (MAGs) and Partial Ancestral Graphs (PAGs)
+
+Some structure learning / causal discovery algorithms, such as Fast Causal Inference (FCI), output a PAG/MAG. Unlike Directed Acyclic Graphs (DAGs) and PDAGs (Partial Directed Acyclic Graphs), PAGs and MAGs can potentially have four different types of edges: directed (->, <-), bidirected (<->), partially directed (o->, <-o), and nondirected (o-o). Currently, pgmpy internally uses networkx for representing DAGs and CPDAGs; however, networkx doesn't offer a straightforward way to represent these different types of edges. One potential way to represent all these different edge types in networkx is to specify edge attributes. For example:
 
 ```python
 import networkx as nx
@@ -25,8 +26,9 @@ G = nx.DiGraph([('X', 'Y'), ('Y', 'X')])
 G['X']['Y']['type'] = 'o'
 G['Y']['X']['type'] = 'o'
 ```
-
- In this project, we would like to use this respresentation to add base classes to represent MAGs and PAGs along with some helper methods to work with them.
+We would also want graph traversal algorithms to be consistent with this representation. Ideally, be the end of the project we should have:
+1. Two base classes MAG and PAG for representing these graphs, similar to DAG and CPDAG: https://github.com/pgmpy/pgmpy/blob/dev/pgmpy/base/DAG.py
+2. We would want to figure out a way such that graph traversal algorithms and algorithms dependent on them (such as d-separation) work as expected.
 
 References
 1. https://www.jmlr.org/papers/volume9/zhang08a/zhang08a.pdf
