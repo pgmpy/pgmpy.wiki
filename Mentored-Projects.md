@@ -4,7 +4,7 @@ If you are looking for a project to work on, have a look at some potential mento
 2. Outreachy: https://www.outreachy.org/docs/community/#intern-funding
 3. Google Summer of Code: https://summerofcode.withgoogle.com/
 
-## Implement classes for representing Maximal Ancestral Graphs (MAGs) and Partial Ancestral Graphs (PAGs)
+## 1. Implement classes for representing Maximal Ancestral Graphs (MAGs) and Partial Ancestral Graphs (PAGs)
 
 Some structure learning / causal discovery algorithms, such as Fast Causal Inference (FCI), output a PAG/MAG. Unlike Directed Acyclic Graphs (DAGs) and PDAGs (Partial Directed Acyclic Graphs), PAGs and MAGs can potentially have four different types of edges: directed (->, <-), bidirected (<->), partially directed (o->, <-o), and nondirected (o-o). Currently, pgmpy internally uses networkx for representing DAGs and CPDAGs; however, networkx doesn't offer a straightforward way to represent these different types of edges. One potential way to represent all these different edge types in networkx is to specify edge attributes. For example:
 
@@ -34,7 +34,7 @@ References
 1. https://www.jmlr.org/papers/volume9/zhang08a/zhang08a.pdf
 2. https://arxiv.org/pdf/1302.4983
 
-## Make Linear Gaussian Bayesian Networks and Structural Equation Models interoperable
+## 2. Make Linear Gaussian Bayesian Networks and Structural Equation Models interoperable
 Theoretically, there is a significant overlap between Linear Gaussian Bayesian Networks (BNs) and Structural Equation Models (SEM), with two main differences:
 1. SEMs include explicit error terms.
 2. SEMs permit error correlation.
