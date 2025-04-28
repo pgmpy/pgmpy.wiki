@@ -1,8 +1,4 @@
-If you are looking for a project to work on, have a look at some potential mentored projects below. Please feel free to suggest any other ideas. If you find any of the projects interesting or want to discuss them, please feel free to email me at ankurankan [at] gmail [dot] com. Additionally, there are also a few funding opportunities that we could apply for to fund your time:
-
-1. NumFocus Small Developments Grant: https://numfocus.org/programs/small-development-grants
-2. Outreachy: https://www.outreachy.org/docs/community/#intern-funding
-3. Google Summer of Code: https://summerofcode.withgoogle.com/
+If you are looking for a project to work on, have a look at some potential mentored projects below. Please feel free to suggest any other ideas. If you find any of the projects interesting or want to discuss them, please feel free to email me at ankurankan [at] gmail [dot] com.
 
 ## 1. Implement classes for representing Maximal Ancestral Graphs (MAGs) and Partial Ancestral Graphs (PAGs)
 
