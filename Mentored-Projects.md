@@ -1,4 +1,4 @@
-If you are looking for a project to work on, have a look at some potential mentored projects below. Please feel free to suggest any other ideas. If you find any of the projects interesting or want to discuss them, please feel free to email me at ankurankan [at] gmail [dot] com.
+If you are looking for a project to work on, have a look at some potential mentored projects below. Please feel free to suggest any other ideas. If you find any of the projects interesting or want to discuss them, please contact us on our Discord or mailing list.
 
 ## 1. Implement classes for representing Maximal Ancestral Graphs (MAGs) and Partial Ancestral Graphs (PAGs)
 
