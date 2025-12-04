@@ -7,6 +7,7 @@ Dependencies:
 5. sphinx-copybutton
 6. sphinx-design
 7. sphinxext-opengraph
+8. sphinx_sitemap
 
 Directory structure:
 ```
