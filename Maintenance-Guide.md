@@ -1,13 +1,8 @@
 # Building Docs:
-Dependencies:
-1. sphinx
-2. nbsphinx
-3. numpydoc
-4. sphinx_rtd_theme
-5. sphinx-copybutton
-6. sphinx-design
-7. sphinxext-opengraph
-8. sphinx_sitemap
+Install Dependencies:
+```
+pip install sphinx nbsphinx numpydoc sphinx_rtd_theme sphinx-copybutton sphinx-design sphinxext-opengraph sphinx_sitemap
+```
 
 Directory structure:
 ```
