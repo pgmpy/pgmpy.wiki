@@ -1,5 +1,15 @@
 If you are looking for a project to work on, have a look at some potential mentored projects below. Please feel free to suggest any other ideas. If you find any of the projects interesting or want to discuss them, please contact us on our Discord or mailing list.
 
+## 1. Pairwise causal discovery algorithms
+
+Design the main interface and implement a few algorithms.
+
+## 2. Implement a few causal discovery algorithms.
+
+## 3. Add features to the Linear Gaussian Bayesian Network class.
+
+# Older Projects
+
 ## 1. Implement classes for representing Maximal Ancestral Graphs (MAGs) and Partial Ancestral Graphs (PAGs)
 
 Some structure learning / causal discovery algorithms, such as Fast Causal Inference (FCI), output a PAG/MAG. Unlike Directed Acyclic Graphs (DAGs) and PDAGs (Partial Directed Acyclic Graphs), PAGs and MAGs can potentially have four different types of edges: directed (->, <-), bidirected (<->), partially directed (o->, <-o), and nondirected (o-o). Currently, pgmpy internally uses networkx for representing DAGs and CPDAGs; however, networkx doesn't offer a straightforward way to represent these different types of edges. One potential way to represent all these different edge types in networkx is to specify edge attributes. For example:
