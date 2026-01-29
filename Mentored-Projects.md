@@ -4,9 +4,15 @@ If you are looking for a project to work on, have a look at some potential mento
 
 The goal of causal discovery algorithms is to learn the causal structure among random variables from data. pgmpy already implements a few causal discovery algorithms (`pgmpy/causal_discovery`). The project would focus on expanding this to a special class of causal discovery algorithms called pairwise causal discovery. As the name suggests, these methods focus on finding the causal direction between a pair of variables. This is a significantly more difficult problem, and methods usually make stricter assumptions on the data-generating process compared to the general causal discovery method. This project would try to 
 
-## 2. Add new causal discovery algorithms
+Reference:
 
-## 3. Add features to the Linear Gaussian Bayesian Network class
+## 2. Benchmarking framework
+
+Design and implement a benchmarking framework for causal discovery and CI tests.
+
+## 3. Add new causal discovery algorithms
+
+## 4. Add features to the Linear Gaussian Bayesian Network class
 
 pgmpy currently provides three Bayesian Network (BN) classes designed for different variable types:
 
