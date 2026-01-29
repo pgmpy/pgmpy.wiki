@@ -2,11 +2,35 @@ If you are looking for a project to work on, have a look at some potential mento
 
 ## 1. Pairwise causal discovery algorithms
 
-Design the main interface and implement a few algorithms.
+The goal of causal discovery algorithms is to learn the causal structure among random variables from data. pgmpy already implements a few causal discovery algorithms (`pgmpy/causal_discovery`). The project would focus on expanding this to a special class of causal discovery algorithms called pairwise causal discovery. As the name suggests, these methods focus on finding the causal direction between a pair of variables. This is a significantly more difficult problem, and methods usually make stricter assumptions on the data-generating process compared to the general causal discovery method. This project would try to 
 
-## 2. Implement a few causal discovery algorithms.
+## 2. Add new causal discovery algorithms
 
-## 3. Add features to the Linear Gaussian Bayesian Network class.
+## 3. Add features to the Linear Gaussian Bayesian Network class
+
+pgmpy currently provides three Bayesian Network (BN) classes designed for different variable types:
+
+1. **Discrete Bayesian Network**: for fully discrete datasets  
+2. **Gaussian Bayesian Network**: for fully continuous Gaussian datasets  
+3. **Functional Bayesian Network**: for datasets containing a mix of continuous, discrete, and ordinal variables  
+
+Each BN class has two core components:
+
+- **Network structure**: the directed acyclic graph (DAG) defining dependencies  
+- **Parameterization**: the conditional distributions associated with the structure  
+
+At present, all three implementations share a common structural representation (they inherit from the `DAG` class), but each class defines its own parameterization and exposes a slightly different set of methods. In the longer term, pgmpy would benefit from a unified BN interface: a single BN class whose behavior is determined by the chosen parameterization (discrete, Gaussian, or functional). Since the current codebase uses three separate classes, a practical first step toward this unification is to align their capabilities and APIs.
+
+This project focuses on improving feature parity by extending the Linear Gaussian BN functionality. Proposed tasks include:
+
+1. **Expand simulation support for Linear Gaussian BNs**
+   - Add support for **virtual evidence** during simulation.
+   - Add support for **missing-data simulations** (e.g., generating samples with missingness patterns, or simulating under partially observed settings).
+
+2. **Extend parameter learning for Linear Gaussian BNs**
+   - Enhance the `fit` method to support **Bayesian estimation** (in addition to existing estimation approaches, if any).
+   - Based on Bayesian estimation support, implement `fit_update` to enable **online learning** (incremental updates as new data arrives).
+
 
 # Older Projects
 
