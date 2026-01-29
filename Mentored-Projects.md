@@ -2,9 +2,18 @@ If you are looking for a project to work on, have a look at some potential mento
 
 ## 1. Pairwise causal discovery algorithms
 
-The goal of causal discovery algorithms is to learn the causal structure among random variables from data. pgmpy already implements a few causal discovery algorithms (`pgmpy/causal_discovery`). The project would focus on expanding this to a special class of causal discovery algorithms called pairwise causal discovery. As the name suggests, these methods focus on finding the causal direction between a pair of variables. This is a significantly more difficult problem, and methods usually make stricter assumptions on the data-generating process compared to the general causal discovery method.
+Causal discovery aims to infer causal relationships among random variables from observational data. pgmpy already includes several causal discovery methods under `pgmpy/causal_discovery`. This project proposes extending that module with **pairwise (bivariate) causal discovery** algorithms.
 
-This project would aim to design the base classes for the pairwise causal discovery algorithms and implement a few (TODO: come up with an initial list).
+Pairwise causal discovery focuses on a simpler interface—**two variables at a time**—by estimating the causal direction between a pair (e.g., `X → Y` vs. `Y → X`). Despite the reduced scope, the problem is often *harder* in practice because it is generally not identifiable without additional assumptions. As a result, pairwise methods typically rely on stronger constraints on the data-generating process (e.g., additive noise structure, non-Gaussianity, distributional asymmetries) than many multivariate causal discovery approaches.
+
+The main objectives of this project are: 
+Project objectives
+
+1. Design base classes and a consistent API similar to the current causal discvoery methods.
+2. Implement an initial set of pairwise algorithms:
+     - **Additive Noise Models (ANM)**: regress in both directions and test independence of residuals.
+     - **Information-Geometric Causal Inference (IGCI)**: exploits asymmetries between cause and effect distributions.
+     - **Linear non-Gaussian (LiNGAM-style) bivariate direction**: direction based on non-Gaussianity/independence criteria under a linear model.
 
 Reference: https://www.jmlr.org/papers/volume17/14-518/14-518.pdf
 
