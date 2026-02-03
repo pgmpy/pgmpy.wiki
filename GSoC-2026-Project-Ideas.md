@@ -60,6 +60,19 @@ In this project, we would like to make this process easier by building a flexibl
 **Difficulty Rating:** Medium  
 **Potential Mentors:** Ankur Ankan  
 
-## Add new causal discovery algorithms
+## Expand Causal Discovery Algorithms
 
+pgmpy already includes several causal discovery methods, but many newer methods have been proposed. These methods can perform better for certain datasets, support different data types, or are faster.
+This project aims to expand the set of causal discovery algorithms available in pgmpy, with an emphasis on modern functional/SEM-based and continuous-optimization-based methods. We would like to add these new methods to pgmpy while maintaining a consistent API and sklearn compatibility. The methods to add are:
 
+- **Functional / SEM-based methods**
+  - **LiNGAM**
+  - **DirectLiNGAM**
+
+- **Continuous optimization-based methods**
+  - **NOTEARS**
+  - **DAGMA** (and related variants where feasible)
+
+**Expected Time:** 350 hours  
+**Difficulty Rating:** Medium  
+**Potential Mentors:** Ankur Ankan  
