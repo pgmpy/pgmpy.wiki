@@ -1,6 +1,3 @@
-Project Ideas for Google Summer of Code (GSoC) 2026
-===
-
 ## Pairwise causal discovery algorithms
 
 Causal discovery methods aim to infer causal relationships among random variables from observational data. pgmpy already includes several causal discovery methods under the `causal_discovery` module. This project proposes extending that module with **pairwise (bivariate) causal discovery** algorithms.
