@@ -16,14 +16,6 @@ The main objectives of this project are:
 **Difficulty Rating:** Hard  
 **Potential Mentors:** Ankur Ankan  
 
-## Implement a Benchmarking framework
-
-Both 
-
-## Add new causal discovery algorithms
-
-TODO: Make a list of causal discovery algorithms that should be added.
-
 ## Expand Linear Gaussian Bayesian Networks
 
 pgmpy currently provides three Bayesian Network (BN) classes designed for different variable types:
@@ -48,3 +40,16 @@ This project focuses on improving feature parity by extending the Linear Gaussia
 2. **Extend parameter learning for Linear Gaussian BNs**
    - Enhance the `fit` method to support **Bayesian estimation** (in addition to existing estimation approaches, if any).
    - Based on Bayesian estimation support, implement `fit_update` to enable **online learning** (incremental updates as new data arrives).
+
+**Expected Time:** 350 hours  
+**Difficulty Rating:** Hard  
+**Potential Mentors:** Ankur Ankan  
+
+## Implement a Benchmarking framework
+
+Both 
+
+## Add new causal discovery algorithms
+
+TODO: Make a list of causal discovery algorithms that should be added.
+
