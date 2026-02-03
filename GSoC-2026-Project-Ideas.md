@@ -1,4 +1,4 @@
-## Pairwise causal discovery algorithms
+## Pairwise Causal Discovery Algorithms
 
 Causal discovery methods aim to infer causal relationships among random variables from observational data. pgmpy already includes several causal discovery methods under the `causal_discovery` module. This project proposes extending that module with **pairwise (bivariate) causal discovery** algorithms.
 
@@ -13,7 +13,7 @@ The main objectives of this project are:
 
 **Reference:** https://www.jmlr.org/papers/volume17/14-518/14-518.pdf  
 **Expected Time:** 350 hours  
-**Difficulty Rating:** Hard  
+**Difficulty Rating:** Medium  
 **Potential Mentors:** Ankur Ankan  
 
 ## Expand Linear Gaussian Bayesian Networks
@@ -47,9 +47,19 @@ This project focuses on improving feature parity by extending the Linear Gaussia
 
 ## Implement a Benchmarking framework
 
-Both 
+pgmpy includes a broad set of tools for causal discovery, conditional independence (CI) testing, and causal identification/effect estimation. In both research and practice, users often want to compare these methods on datasets. However, for most real-world problems, the causal ground truth is unknown, which makes meaningful evaluation difficult. As a result, users typically rely on simulated data where a known model is used to simulate data, and the known model is then used as the ground truth. 
+
+In this project, we would like to make this process easier by building a flexible benchmarking framework that standardizes how pgmpy causal methods are evaluated both on simulated or real data (in the presence of ground truth). The resulting framework should have the following features:
+- takes one or more **data simulators** (configurable data-generation procedures),
+- takes one or more **method objects** for tasks such as causal discovery or CI testing,
+- takes one or more **metrics** suitable for the task,
+- runs the full set of experiments across combinations, and
+- outputs results in a structured, reproducible format (e.g., tables/JSON, with optional summaries).
+
+**Expected Time:** 350 hours  
+**Difficulty Rating:** Medium  
+**Potential Mentors:** Ankur Ankan  
 
 ## Add new causal discovery algorithms
 
-TODO: Make a list of causal discovery algorithms that should be added.
 
