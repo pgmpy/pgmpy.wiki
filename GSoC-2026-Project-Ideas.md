@@ -43,7 +43,7 @@ This project focuses on improving feature parity by extending the Linear Gaussia
 
 **Expected Time:** 350 hours  
 **Difficulty Rating:** Hard  
-**Potential Mentors:** Ankur Ankan  
+**Potential Mentors:** Ankur Ankan, Nimish Purohit
 
 ## Implement a Benchmarking framework
 
@@ -58,7 +58,7 @@ In this project, we would like to make this process easier by building a flexibl
 
 **Expected Time:** 350 hours  
 **Difficulty Rating:** Medium  
-**Potential Mentors:** Ankur Ankan  
+**Potential Mentors:** Ankur Ankan, Nimish Purohit
 
 ## Expand Causal Discovery Algorithms
 
@@ -75,4 +75,4 @@ This project aims to expand the set of causal discovery algorithms available in 
 
 **Expected Time:** 350 hours  
 **Difficulty Rating:** Medium  
-**Potential Mentors:** Ankur Ankan  
+**Potential Mentors:** Ankur Ankan, Nimish Purohit
