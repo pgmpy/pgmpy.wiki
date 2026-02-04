@@ -14,7 +14,7 @@ The main objectives of this project are:
 **Reference:** https://www.jmlr.org/papers/volume17/14-518/14-518.pdf  
 **Expected Time:** 350 hours  
 **Difficulty Rating:** Medium  
-**Potential Mentors:** Ankur Ankan  
+**Potential Mentors:** Ankur Ankan, Nimish Purohit
 
 ## Expand Linear Gaussian Bayesian Networks
 
