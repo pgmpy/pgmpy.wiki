@@ -16,35 +16,6 @@ The main objectives of this project are:
 **Difficulty Rating:** Medium  
 **Potential Mentors:** Ankur Ankan, Nimish Purohit
 
-## Expand Linear Gaussian Bayesian Networks
-
-pgmpy currently provides three Bayesian Network (BN) classes designed for different variable types:
-
-1. **Discrete Bayesian Network**: for fully discrete datasets  
-2. **Gaussian Bayesian Network**: for fully continuous Gaussian datasets  
-3. **Functional Bayesian Network**: for datasets containing a mix of continuous, discrete, and ordinal variables  
-
-Each BN class has two core components:
-
-- **Network structure**: the directed acyclic graph (DAG) defining dependencies  
-- **Parameterization**: the conditional distributions associated with the structure  
-
-At present, all three implementations share a common structural representation (they inherit from the `DAG` class), but each class defines its own parameterization and exposes a slightly different set of methods. In the longer term, pgmpy would benefit from a unified BN interface: a single BN class whose behavior is determined by the chosen parameterization (discrete, Gaussian, or functional). Since the current codebase uses three separate classes, a practical first step toward this unification is to align their capabilities and APIs.
-
-This project focuses on improving feature parity by extending the Linear Gaussian BN functionality. Proposed tasks include:
-
-1. **Expand simulation support for Linear Gaussian BNs**
-   - Add support for **virtual evidence** during simulation.
-   - Add support for **missing-data simulations** (e.g., generating samples with missingness patterns, or simulating under partially observed settings).
-
-2. **Extend parameter learning for Linear Gaussian BNs**
-   - Enhance the `fit` method to support **Bayesian estimation** (in addition to existing estimation approaches, if any).
-   - Based on Bayesian estimation support, implement `fit_update` to enable **online learning** (incremental updates as new data arrives).
-
-**Expected Time:** 350 hours  
-**Difficulty Rating:** Hard  
-**Potential Mentors:** Ankur Ankan, Nimish Purohit
-
 ## Implement a Benchmarking framework
 
 pgmpy includes a broad set of tools for causal discovery, conditional independence (CI) testing, and causal identification/effect estimation. In both research and practice, users often want to compare these methods on datasets. However, for most real-world problems, the causal ground truth is unknown, which makes meaningful evaluation difficult. As a result, users typically rely on simulated data where a known model is used to simulate data, and the known model is then used as the ground truth. 
