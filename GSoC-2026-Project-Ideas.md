@@ -47,3 +47,30 @@ This project aims to expand the set of causal discovery algorithms available in 
 **Expected Time:** 350 hours  
 **Difficulty Rating:** Medium  
 **Potential Mentors:** Ankur Ankan, Nimish Purohit
+
+## Expand Causal Identification Module
+
+pgmpy already supports several graphical causal identification strategies, such as the backdoor criterion, frontdoor criterion, and instrumental variables. These existing methods are role-based: they inspect the causal graph and assign roles to nodes (e.g., identifying a valid adjustment set or instrument). While intuitive, role-based methods are incomplete, and they cannot identify every causal effect that is theoretically identifiable from the graph.
+
+This project proposes extending pgmpy's identification capabilities with non-role based identification methods. Unlike role-based approaches, these algorithms output a closed-form formula over observed distributions for the target causal effect, or return a failure when identification is not possible. Compared to role-based methods, these algorithms can identify more causal effects in the model. For example, the ID algorithm is complete for semi-Markovian models, strictly subsuming what backdoor, frontdoor, and IV criteria can achieve individually.
+
+
+The main objectives of this project are:
+
+1. Design and implement a symbolic probability expression class to represent the distribution formulas output by identification algorithms (marginals, conditionals, interventional distributions, products, and summations over variable subsets). The class should support simplification and pretty-printing (e.g., LaTeX).  
+
+2. Implement the following identification algorithms:  
+- ID: identifies causal effects P(y | do(x)) in semi-Markovian models.  
+- IDC: handles conditional identification queries P(y | do(x), z).  
+- ID*: identifies conditional causal effects P(y | x, do(z)) from a mix of observations and interventions.
+- σ-ID: identification from a combination of observational and experimental distributions.
+
+References: 
+- ID: Shpitser, I. and Pearl, J. (2006). Identification of Joint Interventional Distributions in Recursive Semi-Markovian Causal Models. AAAI-06.
+- IDC: Shpitser, I. and Pearl, J. (2012). Identification of Conditional Interventional Distributions. UAI-06.
+- ID*: Shpitser, I. and Pearl, J. (2008). Complete Identification Methods for the Causal Hierarchy. JMLR, 9, 1941–1979.
+- σ-ID: Bareinboim, E. and Pearl, J. (2012). Causal Inference by Surrogate Experiments: z-Identifiability. UAI-12.
+
+**Expected Time:** 350 hours  
+**Difficulty Rating:** Hard  
+**Potential Mentors:** Ankur Ankan, Nimish Purohit  
