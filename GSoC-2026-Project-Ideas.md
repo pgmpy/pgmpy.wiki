@@ -5,7 +5,7 @@ Causal discovery methods aim to infer causal relationships among random variable
 Pairwise causal discovery focuses on a simpler interface **two variables at a time** by estimating the causal direction between a pair (e.g., `X -> Y` vs. `Y -> X`). Despite the reduced scope, the problem is often *harder* in practice because it is generally not identifiable without additional assumptions. As a result, pairwise methods typically rely on stronger constraints on the data-generating process (e.g., additive noise structure, non-Gaussianity, distributional asymmetries) than many multivariate causal discovery approaches.
 
 The main objectives of this project are:
-1. Design base classes and a consistent API similar to the current causal discvoery methods.
+1. Design base classes and a consistent API similar to the current causal discovery methods.
 2. Implement an initial set of pairwise algorithms:
      - **Additive Noise Models (ANM)**: regress in both directions and test independence of residuals.
      - **Information-Geometric Causal Inference (IGCI)**: exploits asymmetries between cause and effect distributions.
