@@ -73,4 +73,4 @@ References:
 
 **Expected Time:** 350 hours  
 **Difficulty Rating:** Hard  
-**Potential Mentors:** Ankur Ankan, Nimish Purohit  
+**Potential Mentors:** Ankur Ankan, Raunak Dev
