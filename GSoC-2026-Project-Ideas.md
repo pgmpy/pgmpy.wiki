@@ -1,3 +1,5 @@
+**Note: For people interested in applying for GSoC or ESoC, we strictly require at least one contribution/PR to the package for your application to be considered.**
+
 ## Pairwise Causal Discovery Algorithms
 
 Causal discovery methods aim to infer causal relationships among random variables from observational data. pgmpy already includes several causal discovery methods under the `causal_discovery` module. This project proposes extending that module with **pairwise (bivariate) causal discovery** algorithms.
