@@ -29,6 +29,10 @@ In this project, we would like to make this process easier by building a flexibl
 - runs the full set of experiments across combinations, and
 - outputs results in a structured, reproducible format (e.g., tables/JSON, with optional summaries).
 
+Other relevant packages/papers:
+1. https://github.com/surajjunni/UPREVE
+2. https://causalbench.org/home/benchmarks
+
 **Expected Time:** 350 hours  
 **Difficulty Rating:** Medium  
 **Potential Mentors:** Ankur Ankan, Nimish Purohit
